@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login2</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="main-container">
+        <header class="topbar" aria-hidden="true">
+          <div class="logo-mark"></div>
+          <div class="logo-text">Logo</div>
+        </header>
+
+        <main class="center-wrap" role="main">
+          <div class="layout">
+            <div style="flex: 1"></div>
+
+            <section class="card" aria-labelledby="loginTitle">
+              <h1 id="loginTitle" class="title">Login</h1>
+              <div class="subtitle">Hi, Welcome back</div>
+
+              <button
+                class="btn-google"
+                type="button"
+                aria-label="Sign in with Google"
+              >
+                <span>Login with Google</span>
+              </button>
+
+              <div class="or-row" aria-hidden="true">
+                <span>or Login with Email</span>
+              </div>
+
+              <form>
+                <div>
+                  <label for="email">Email</label>
+                  <input
+                    id="email"
+                    class="input"
+                    type="email"
+                    placeholder="E.g. albino@email.com"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="password">Password</label>
+                  <div class="password-field">
+                    <input
+                      id="password"
+                      class="input"
+                      type="password"
+                      placeholder="Enter your password"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="row-between">
+                  <label class="remember"
+                    ><input
+                      type="checkbox"
+                      style="width: 16px; height: 16px; border-radius: 4px"
+                    />
+                    Remember Me</label
+                  >
+                  <a class="forgot" href="#">Forgot Password?</a>
+                </div>
+
+                <button class="btn-primary" type="submit">Login</button>
+              </form>
+
+              <div class="footer">
+                Not registered yet? <a href="#">Create an account</a>
+              </div>
+            </section>
+
+            <div style="flex: 1"></div>
+          </div>
+        </main>
+
+        <div class="side-image-container">
+          <img src="./images/image-log.jpg" alt="side-image" />
+        </div>
+      </div>
+    </header>
+  </body>
+</html>

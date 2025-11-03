@@ -1,0 +1,260 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto,
+    "Helvetica Neue", Arial;
+}
+.scroll-container {
+  background: white;
+  padding: 2em;
+  margin: auto;
+  max-width: 450px;
+  max-height: 350px;
+  /* This displays hides the scrollbar on the element, however, it affects its scrolling function */
+  overflow: hidden;
+}
+html,
+body {
+  max-height: 100%;
+  overflow: hidden;
+  margin: 0;
+}
+body {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfbff 100%);
+  color: #0f1724;
+}
+
+.main-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-height: 100vh;
+}
+
+.center-wrap {
+  width: 100%;
+  max-width: 1180px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.layout {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 72px;
+}
+
+.card {
+  width: 420px;
+  margin-top: 0px;
+  padding: 0px 36px;
+  border-radius: 12px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 8px 0 4px 0;
+  color: #111827;
+  text-align: center;
+}
+.subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+/* Google button */
+.btn-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #e8e8f7;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+/* or divider */
+.or-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+  color: #9aa0b4;
+  font-size: 13px;
+}
+
+.or-row span {
+  white-space: nowrap;
+  padding: 0 8px;
+  color: #9aa0b4;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+label {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.input {
+  width: 100%;
+  background: #fbfbfd;
+  border: 1px solid #eef0ff;
+  border-radius: 8px;
+  padding: 12px 12px;
+  font-size: 14px;
+  color: #111827;
+  outline: none;
+  transition: box-shadow 0.12s, border-color 0.12s;
+}
+.input:focus {
+  border-color: #a78cdd;
+  box-shadow: 0 6px 20px rgba(46, 33, 255, 0.06);
+}
+
+/* password field and eye */
+.password-field {
+  position: relative;
+  display: flex;
+}
+.password-field input {
+  padding-right: 44px;
+  width: 100%;
+}
+
+/* row between */
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.forgot {
+  font-size: 13px;
+  color: #3b2be6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  margin-top: 10px;
+  background: #a78cdd;
+  color: #fff;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 6px 30px rgba(46, 33, 255, 0.08);
+}
+
+/* footer */
+.footer {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+}
+.footer a {
+  color: #a78cdd;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+header.topbar {
+  position: absolute;
+  left: 28px;
+  top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-mark {
+  width: 36px;
+  height: 20px;
+  background: #a78cdd;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(46, 33, 255, 0.08) inset;
+}
+
+.logo-text {
+  font-weight: 700;
+  color: #172033;
+  letter-spacing: 0.2px;
+  font-size: 16px;
+}
+
+@media (max-width: 1200px) {
+  .side-image-container {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .card {
+    width: 92%;
+  }
+  header.topbar {
+    left: 14px;
+    top: 12px;
+  }
+  .title {
+    font-size: 28px;
+  }
+
+  .row-between {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .layout {
+    gap: 0;
+  }
+
+  .center-wrap {
+    width: 100%;
+    max-width: 1180px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 150px;
+  }
+
+  .card {
+    width: 420px;
+    margin-top: -50px;
+  }
+}
